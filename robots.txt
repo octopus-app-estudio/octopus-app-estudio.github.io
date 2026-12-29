@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://octopus-app-estudio.github.io/octopus/sitemap.xml
